@@ -9,6 +9,11 @@ I build AI agents, security tools and IT automations at **Quantium**. I have sev
 
 **[Website](https://manikantaraavi.netlify.app/)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/manikantaraavi/)** &nbsp; **[Résumé](https://manikantaraavi.netlify.app/resume.pdf)** &nbsp; **[Open my terminal](https://manikantaraavi.netlify.app/terminal/)**
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="art/room-light.svg">
+  <img src="art/room-dark.svg" width="100%" alt="Pixel art of my desk in Hyderabad: the Charminar in the window, a small robot, a sleeping cat, and a screen listing my agents">
+</picture>
+
 ## How I build agents
 
 <picture>
@@ -38,7 +43,7 @@ The rules set the risk. The model only explains it. A person makes the decision.
 
 <a href="https://github.com/manikantaraavi/BandVitals"><img src="https://raw.githubusercontent.com/manikantaraavi/BandVitals/main/docs/images/banner.png" width="100%" alt="BandVitals, an Android app for the Noise REP band"></a>
 
-A free Android app that reads the Noise REP fitness band directly and shows recovery, sleep, naps and effort. It has no internet permission, so health data stays on the phone. [See the code and download it](https://github.com/manikantaraavi/BandVitals).
+A free Android app that reads the Noise REP fitness band directly and shows recovery, sleep, naps and effort. It never sends your health data anywhere. [See the code and download it](https://github.com/manikantaraavi/BandVitals).
 
 ## Certifications
 
@@ -59,8 +64,15 @@ A free Android app that reads the Noise REP fitness band directly and shows reco
 | **Endpoints** | Intune, Autopilot, SCCM, Active Directory, Citrix VDI |
 | **Cloud** | Azure, AWS, Google Cloud Run, Docker, GitHub Actions |
 
+## My career, as a git log
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="art/career-light.svg">
+  <img src="art/career-dark.svg" width="100%" alt="My jobs since 2019, from desktop support to AI, automation and security engineer. The table below has the same list.">
+</picture>
+
 <details>
-<summary><b>Where I've worked</b></summary>
+<summary>The same list as text</summary>
 <br>
 
 | When | Where | Role |
@@ -74,12 +86,6 @@ A free Android app that reads the Noise REP fitness band directly and shows reco
 
 MCA (2026) and B.Com Computers (2023), Andhra University.
 
-</details>
-
-<details>
-<summary><b>My GitHub activity</b></summary>
-<br>
-<img src="github-metrics.svg" width="100%" alt="My GitHub activity, updated automatically">
 </details>
 
 ---

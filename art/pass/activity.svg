@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1086" height="284" viewBox="0 0 1086 284" shape-rendering="crispEdges" role="img" aria-labelledby="t d">
-<title id="t">GitHub activity • 52 WEEKS  /  UTC</title><desc id="d">28 Dec 2025 – 26 Dec 2026. 3,407 contributions on 363 days. Longest streak 231 days. Peak week 109 contributions.</desc>
+<title id="t">GitHub activity • 52 WEEKS  /  UTC</title><desc id="d">28 Dec 2025 – 26 Dec 2026. 3,409 contributions on 363 days. Longest streak 231 days. Peak week 111 contributions.</desc>
 <style>
 text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
 @keyframes b3{0%,2.344%{opacity:1}2.394%,97%{opacity:0}100%{opacity:1}}
@@ -388,7 +388,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <text x="62" y="311" font-size="15" fill="#a1bfc1" >Jan</text>
 <text x="52" y="403" font-size="14" fill="#9ebbbb" text-anchor="end">Thu</text>
 <rect x="62" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-01-01 · 13</title></rect>
-<rect x="62" y="391" width="15" height="14" rx="0" fill="#54baa1" style="animation:b4 42.35s linear infinite" pointer-events="none"/>
+<rect x="62" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b4 42.35s linear infinite" pointer-events="none"/>
 <rect x="62" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-01-02 · 8</title></rect>
 <rect x="62" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b5 42.35s linear infinite" pointer-events="none"/>
 <text x="52" y="437" font-size="14" fill="#9ebbbb" text-anchor="end">Sat</text>
@@ -498,7 +498,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="214" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-02-23 · 15</title></rect>
 <rect x="214" y="340" width="15" height="14" rx="0" fill="#54baa1" style="animation:b57 42.35s linear infinite" pointer-events="none"/>
 <rect x="214" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-02-24 · 13</title></rect>
-<rect x="214" y="357" width="15" height="14" rx="0" fill="#54baa1" style="animation:b58 42.35s linear infinite" pointer-events="none"/>
+<rect x="214" y="357" width="15" height="14" rx="0" fill="#2a8378" style="animation:b58 42.35s linear infinite" pointer-events="none"/>
 <rect x="214" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-02-25 · 14</title></rect>
 <rect x="214" y="374" width="15" height="14" rx="0" fill="#54baa1" style="animation:b59 42.35s linear infinite" pointer-events="none"/>
 <rect x="214" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-02-26 · 11</title></rect>
@@ -521,7 +521,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="233" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-03-06 · 9</title></rect>
 <rect x="233" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b68 42.35s linear infinite" pointer-events="none"/>
 <rect x="233" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-03-07 · 13</title></rect>
-<rect x="233" y="425" width="15" height="14" rx="0" fill="#54baa1" style="animation:b69 42.35s linear infinite" pointer-events="none"/>
+<rect x="233" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b69 42.35s linear infinite" pointer-events="none"/>
 <rect x="252" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-03-08 · 7</title></rect>
 <rect x="252" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b70 42.35s linear infinite" pointer-events="none"/>
 <rect x="252" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-03-09 · 14</title></rect>
@@ -602,7 +602,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="347" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-04-15 · 7</title></rect>
 <rect x="347" y="374" width="15" height="14" rx="0" fill="#2a8378" style="animation:b108 42.35s linear infinite" pointer-events="none"/>
 <rect x="347" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-04-16 · 13</title></rect>
-<rect x="347" y="391" width="15" height="14" rx="0" fill="#54baa1" style="animation:b109 42.35s linear infinite" pointer-events="none"/>
+<rect x="347" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b109 42.35s linear infinite" pointer-events="none"/>
 <rect x="347" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-04-17 · 16</title></rect>
 <rect x="347" y="408" width="15" height="14" rx="0" fill="#54baa1" style="animation:b110 42.35s linear infinite" pointer-events="none"/>
 <rect x="347" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-04-18 · 10</title></rect>
@@ -633,7 +633,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="385" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b123 42.35s linear infinite" pointer-events="none"/>
 <text x="385" y="311" font-size="15" fill="#a1bfc1" >May</text>
 <rect x="385" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-05-01 · 13</title></rect>
-<rect x="385" y="408" width="15" height="14" rx="0" fill="#54baa1" style="animation:b124 42.35s linear infinite" pointer-events="none"/>
+<rect x="385" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b124 42.35s linear infinite" pointer-events="none"/>
 <rect x="385" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-05-02 · 10</title></rect>
 <rect x="385" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b125 42.35s linear infinite" pointer-events="none"/>
 <rect x="404" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-05-03 · 3</title></rect>
@@ -700,7 +700,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="480" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-02 · 14</title></rect>
 <rect x="480" y="357" width="15" height="14" rx="0" fill="#54baa1" style="animation:b156 42.35s linear infinite" pointer-events="none"/>
 <rect x="480" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-03 · 13</title></rect>
-<rect x="480" y="374" width="15" height="14" rx="0" fill="#54baa1" style="animation:b157 42.35s linear infinite" pointer-events="none"/>
+<rect x="480" y="374" width="15" height="14" rx="0" fill="#2a8378" style="animation:b157 42.35s linear infinite" pointer-events="none"/>
 <rect x="480" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-04 · 4</title></rect>
 <rect x="480" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b158 42.35s linear infinite" pointer-events="none"/>
 <rect x="480" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-05 · 15</title></rect>
@@ -730,9 +730,9 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="518" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-17 · 7</title></rect>
 <rect x="518" y="374" width="15" height="14" rx="0" fill="#2a8378" style="animation:b171 42.35s linear infinite" pointer-events="none"/>
 <rect x="518" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-18 · 13</title></rect>
-<rect x="518" y="391" width="15" height="14" rx="0" fill="#54baa1" style="animation:b172 42.35s linear infinite" pointer-events="none"/>
+<rect x="518" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b172 42.35s linear infinite" pointer-events="none"/>
 <rect x="518" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-19 · 13</title></rect>
-<rect x="518" y="408" width="15" height="14" rx="0" fill="#54baa1" style="animation:b173 42.35s linear infinite" pointer-events="none"/>
+<rect x="518" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b173 42.35s linear infinite" pointer-events="none"/>
 <rect x="518" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-20 · 9</title></rect>
 <rect x="518" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b174 42.35s linear infinite" pointer-events="none"/>
 <rect x="537" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-06-21 · 10</title></rect>
@@ -797,7 +797,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="613" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-07-20 · 11</title></rect>
 <rect x="613" y="340" width="15" height="14" rx="0" fill="#2a8378" style="animation:b204 42.35s linear infinite" pointer-events="none"/>
 <rect x="613" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-07-21 · 13</title></rect>
-<rect x="613" y="357" width="15" height="14" rx="0" fill="#54baa1" style="animation:b205 42.35s linear infinite" pointer-events="none"/>
+<rect x="613" y="357" width="15" height="14" rx="0" fill="#2a8378" style="animation:b205 42.35s linear infinite" pointer-events="none"/>
 <rect x="613" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-07-22 · 7</title></rect>
 <rect x="613" y="374" width="15" height="14" rx="0" fill="#2a8378" style="animation:b206 42.35s linear infinite" pointer-events="none"/>
 <rect x="613" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-07-23 · 6</title></rect>
@@ -832,7 +832,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="651" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-06 · 10</title></rect>
 <rect x="651" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b221 42.35s linear infinite" pointer-events="none"/>
 <rect x="651" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-07 · 13</title></rect>
-<rect x="651" y="408" width="15" height="14" rx="0" fill="#54baa1" style="animation:b222 42.35s linear infinite" pointer-events="none"/>
+<rect x="651" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b222 42.35s linear infinite" pointer-events="none"/>
 <rect x="651" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-08 · 8</title></rect>
 <rect x="651" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b223 42.35s linear infinite" pointer-events="none"/>
 <rect x="670" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-09 · 6</title></rect>
@@ -863,7 +863,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="689" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-22 · 4</title></rect>
 <rect x="689" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b237 42.35s linear infinite" pointer-events="none"/>
 <rect x="708" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-23 · 13</title></rect>
-<rect x="708" y="323" width="15" height="14" rx="0" fill="#54baa1" style="animation:b238 42.35s linear infinite" pointer-events="none"/>
+<rect x="708" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b238 42.35s linear infinite" pointer-events="none"/>
 <rect x="708" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-24 · 14</title></rect>
 <rect x="708" y="340" width="15" height="14" rx="0" fill="#54baa1" style="animation:b239 42.35s linear infinite" pointer-events="none"/>
 <rect x="708" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-25 · 10</title></rect>
@@ -879,7 +879,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="727" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-30 · 9</title></rect>
 <rect x="727" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b245 42.35s linear infinite" pointer-events="none"/>
 <rect x="727" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-08-31 · 13</title></rect>
-<rect x="727" y="340" width="15" height="14" rx="0" fill="#54baa1" style="animation:b246 42.35s linear infinite" pointer-events="none"/>
+<rect x="727" y="340" width="15" height="14" rx="0" fill="#2a8378" style="animation:b246 42.35s linear infinite" pointer-events="none"/>
 <text x="727" y="311" font-size="15" fill="#a1bfc1" >Sep</text>
 <rect x="727" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-09-01 · 8</title></rect>
 <rect x="727" y="357" width="15" height="14" rx="0" fill="#2a8378" style="animation:b247 42.35s linear infinite" pointer-events="none"/>
@@ -918,7 +918,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="765" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-09-18 · 5</title></rect>
 <rect x="765" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b264 42.35s linear infinite" pointer-events="none"/>
 <rect x="765" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-09-19 · 13</title></rect>
-<rect x="765" y="425" width="15" height="14" rx="0" fill="#54baa1" style="animation:b265 42.35s linear infinite" pointer-events="none"/>
+<rect x="765" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b265 42.35s linear infinite" pointer-events="none"/>
 <rect x="784" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-09-20 · 9</title></rect>
 <rect x="784" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b266 42.35s linear infinite" pointer-events="none"/>
 <rect x="784" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-09-21 · 8</title></rect>
@@ -945,7 +945,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="803" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-01 · 6</title></rect>
 <rect x="803" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b277 42.35s linear infinite" pointer-events="none"/>
 <rect x="803" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-02 · 13</title></rect>
-<rect x="803" y="408" width="15" height="14" rx="0" fill="#54baa1" style="animation:b278 42.35s linear infinite" pointer-events="none"/>
+<rect x="803" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b278 42.35s linear infinite" pointer-events="none"/>
 <rect x="803" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-03 · 7</title></rect>
 <rect x="803" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b279 42.35s linear infinite" pointer-events="none"/>
 <rect x="822" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-04 · 11</title></rect>
@@ -955,7 +955,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="822" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-06 · 15</title></rect>
 <rect x="822" y="357" width="15" height="14" rx="0" fill="#54baa1" style="animation:b282 42.35s linear infinite" pointer-events="none"/>
 <rect x="822" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-07 · 13</title></rect>
-<rect x="822" y="374" width="15" height="14" rx="0" fill="#54baa1" style="animation:b283 42.35s linear infinite" pointer-events="none"/>
+<rect x="822" y="374" width="15" height="14" rx="0" fill="#2a8378" style="animation:b283 42.35s linear infinite" pointer-events="none"/>
 <rect x="822" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-08 · 12</title></rect>
 <rect x="822" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b284 42.35s linear infinite" pointer-events="none"/>
 <rect x="822" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-09 · 11</title></rect>
@@ -989,7 +989,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="860" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-23 · 11</title></rect>
 <rect x="860" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b299 42.35s linear infinite" pointer-events="none"/>
 <rect x="860" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-24 · 13</title></rect>
-<rect x="860" y="425" width="15" height="14" rx="0" fill="#54baa1" style="animation:b300 42.35s linear infinite" pointer-events="none"/>
+<rect x="860" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b300 42.35s linear infinite" pointer-events="none"/>
 <rect x="879" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-25 · 12</title></rect>
 <rect x="879" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b301 42.35s linear infinite" pointer-events="none"/>
 <rect x="879" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-26 · 10</title></rect>
@@ -1001,7 +1001,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="879" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-29 · 16</title></rect>
 <rect x="879" y="391" width="15" height="14" rx="0" fill="#54baa1" style="animation:b305 42.35s linear infinite" pointer-events="none"/>
 <rect x="879" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-30 · 13</title></rect>
-<rect x="879" y="408" width="15" height="14" rx="0" fill="#54baa1" style="animation:b306 42.35s linear infinite" pointer-events="none"/>
+<rect x="879" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b306 42.35s linear infinite" pointer-events="none"/>
 <rect x="879" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-10-31 · 11</title></rect>
 <rect x="879" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b307 42.35s linear infinite" pointer-events="none"/>
 <text x="898" y="311" font-size="15" fill="#a1bfc1" >Nov</text>
@@ -1024,7 +1024,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="917" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-09 · 8</title></rect>
 <rect x="917" y="340" width="15" height="14" rx="0" fill="#2a8378" style="animation:b316 42.35s linear infinite" pointer-events="none"/>
 <rect x="917" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-10 · 13</title></rect>
-<rect x="917" y="357" width="15" height="14" rx="0" fill="#54baa1" style="animation:b317 42.35s linear infinite" pointer-events="none"/>
+<rect x="917" y="357" width="15" height="14" rx="0" fill="#2a8378" style="animation:b317 42.35s linear infinite" pointer-events="none"/>
 <rect x="917" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-11 · 11</title></rect>
 <rect x="917" y="374" width="15" height="14" rx="0" fill="#2a8378" style="animation:b318 42.35s linear infinite" pointer-events="none"/>
 <rect x="917" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-12 · 5</title></rect>
@@ -1032,7 +1032,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="917" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-13 · 10</title></rect>
 <rect x="917" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b320 42.35s linear infinite" pointer-events="none"/>
 <rect x="917" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-14 · 13</title></rect>
-<rect x="917" y="425" width="15" height="14" rx="0" fill="#54baa1" style="animation:b321 42.35s linear infinite" pointer-events="none"/>
+<rect x="917" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b321 42.35s linear infinite" pointer-events="none"/>
 <rect x="936" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-15 · 12</title></rect>
 <rect x="936" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b322 42.35s linear infinite" pointer-events="none"/>
 <rect x="936" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-11-16 · 10</title></rect>
@@ -1079,11 +1079,11 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="993" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-06 · 12</title></rect>
 <rect x="993" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b343 42.35s linear infinite" pointer-events="none"/>
 <rect x="993" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-07 · 13</title></rect>
-<rect x="993" y="340" width="15" height="14" rx="0" fill="#54baa1" style="animation:b344 42.35s linear infinite" pointer-events="none"/>
+<rect x="993" y="340" width="15" height="14" rx="0" fill="#2a8378" style="animation:b344 42.35s linear infinite" pointer-events="none"/>
 <rect x="993" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-08 · 4</title></rect>
 <rect x="993" y="357" width="15" height="14" rx="0" fill="#2a8378" style="animation:b345 42.35s linear infinite" pointer-events="none"/>
 <rect x="993" y="374" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-09 · 13</title></rect>
-<rect x="993" y="374" width="15" height="14" rx="0" fill="#54baa1" style="animation:b346 42.35s linear infinite" pointer-events="none"/>
+<rect x="993" y="374" width="15" height="14" rx="0" fill="#2a8378" style="animation:b346 42.35s linear infinite" pointer-events="none"/>
 <rect x="993" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-10 · 5</title></rect>
 <rect x="993" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b347 42.35s linear infinite" pointer-events="none"/>
 <rect x="993" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-11 · 6</title></rect>
@@ -1091,7 +1091,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="993" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-12 · 5</title></rect>
 <rect x="993" y="425" width="15" height="14" rx="0" fill="#2a8378" style="animation:b349 42.35s linear infinite" pointer-events="none"/>
 <rect x="1012" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-13 · 13</title></rect>
-<rect x="1012" y="323" width="15" height="14" rx="0" fill="#54baa1" style="animation:b350 42.35s linear infinite" pointer-events="none"/>
+<rect x="1012" y="323" width="15" height="14" rx="0" fill="#2a8378" style="animation:b350 42.35s linear infinite" pointer-events="none"/>
 <rect x="1012" y="340" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-14 · 10</title></rect>
 <rect x="1012" y="340" width="15" height="14" rx="0" fill="#2a8378" style="animation:b351 42.35s linear infinite" pointer-events="none"/>
 <rect x="1012" y="357" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-15 · 6</title></rect>
@@ -1101,7 +1101,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="1012" y="391" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-17 · 7</title></rect>
 <rect x="1012" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b354 42.35s linear infinite" pointer-events="none"/>
 <rect x="1012" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-18 · 13</title></rect>
-<rect x="1012" y="408" width="15" height="14" rx="0" fill="#54baa1" style="animation:b355 42.35s linear infinite" pointer-events="none"/>
+<rect x="1012" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b355 42.35s linear infinite" pointer-events="none"/>
 <rect x="1012" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-19 · 15</title></rect>
 <rect x="1012" y="425" width="15" height="14" rx="0" fill="#54baa1" style="animation:b356 42.35s linear infinite" pointer-events="none"/>
 <rect x="1031" y="323" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-20 · 12</title></rect>
@@ -1116,7 +1116,7 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 <rect x="1031" y="391" width="15" height="14" rx="0" fill="#2a8378" style="animation:b361 42.35s linear infinite" pointer-events="none"/>
 <rect x="1031" y="408" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-25 · 12</title></rect>
 <rect x="1031" y="408" width="15" height="14" rx="0" fill="#2a8378" style="animation:b362 42.35s linear infinite" pointer-events="none"/>
-<rect x="1031" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-26 · 51</title></rect>
+<rect x="1031" y="425" width="15" height="14" rx="0" fill="#17313c"><title>2026-12-26 · 53</title></rect>
 <rect x="1031" y="425" width="15" height="14" rx="0" fill="#ff8056" style="animation:b363 42.35s linear infinite" pointer-events="none"/>
 <g clip-path="url(#field)">
 <g class="snake" style="animation-delay:0.616s"><rect x="65" y="326" width="9" height="8" rx="0" fill="#a58bff"/></g>

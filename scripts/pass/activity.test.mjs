@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {dates,fetchCalendar,fromAPI,fromPublicHTML,crawl,login,normalize,render,summarize} from './activity.mjs';
 
-const keys=dates(Date.parse('2025-02-27T13:35:00Z'));
+const keys=dates(Date.parse('2025-02-26T13:35:00Z'));
 const rows=keys.map((date,i)=>({date,contributionCount:i>=6 && i<9?i:0}));
 const input={data:{user:{login,contributionsCollection:{contributionCalendar:{weeks:[{contributionDays:rows}]}}}}};
 const normalized=normalize(rows,keys);
 const read=file=>readFileSync(new URL('../../'+file,import.meta.url),'utf8');
 
-test('52 complete weeks, last day is yesterday, leap day included',()=>{
+test('52 weeks, last day is today, leap day included',()=>{
   assert.equal(keys.length,364);
   assert.equal(keys.at(-1),'2025-02-26');
   assert.ok(keys.includes('2024-02-29'));
@@ -71,7 +71,7 @@ test('public profile uses tag-free Markdown with working local files',()=>{
   const md=read('Readme.md');
   assert.doesNotMatch(md,/<\/?[a-zA-Z]|<!--|shields\.io|badgen\.net/);
   const assets=Array.from(md.matchAll(/\]\((art\/pass\/[^)]+)\)/g),m=>m[1]);
-  assert.deepEqual(assets,['art/pass/ride.svg','art/pass/activity.svg','art/pass/band.svg','art/pass/app.png']);
+  assert.deepEqual(assets,['ride.svg','h-building.svg','desk.svg','activity.svg','h-tools.svg','inventory.svg','h-beyond.svg','band.svg','app.png','h-certs.svg','certs.svg'].map(f=>'art/pass/'+f));
   for(const file of assets){
     if(file.endsWith('.png')) {
       const bytes=readFileSync(new URL('../../'+file,import.meta.url));

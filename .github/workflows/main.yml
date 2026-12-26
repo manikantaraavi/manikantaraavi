@@ -2,8 +2,8 @@ name: Profile activity
 
 on:
   schedule:
-    # Daily at 06:17 in Hyderabad, after the UTC day closes.
-    - cron: '47 0 * * *'
+    # Every 2 hours. A run that finds nothing new saves nothing.
+    - cron: '47 */2 * * *'
   workflow_dispatch:
   push:
     branches: [main]

@@ -13,9 +13,9 @@ const short = (d,year=false) => new Intl.DateTimeFormat('en-GB', {
 const num = n => n.toLocaleString('en-US');
 
 export function dates(now=Date.now()) {
-  // End at yesterday UTC. Every column has exactly seven completed days.
+  // End today UTC, so the last square keeps growing during the day.
   const today = Date.parse(iso(now));
-  return Array.from({length:364},(_,i)=>iso(today-(364-i)*day));
+  return Array.from({length:364},(_,i)=>iso(today-(363-i)*day));
 }
 
 export function normalize(rows, keys) {
@@ -135,7 +135,7 @@ export function render(days,{demo=false}={}) {
   const text=(a,b,str,sz=17,fill='#a3bfc1',attrs='')=>`<text x="${a}" y="${b}" font-size="${sz}" fill="${fill}" ${attrs}>${str}</text>`;
   const label=demo?'DEMO DATA  /  52 WEEKS':'52 WEEKS  /  UTC';
   const alt=`${demo?'Demonstration only. ':''}${dateRange}. ${num(total)} contributions on ${active} days. Longest streak ${longest} days. Peak week ${num(peak)} contributions.`;
-  parts.push(`<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="284" viewBox="0 0 1086 284" role="img" aria-labelledby="t d">
+  parts.push(`<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="284" viewBox="0 0 1086 284" shape-rendering="crispEdges" role="img" aria-labelledby="t d">
 <title id="t">GitHub activity • ${label}</title><desc id="d">${alt}</desc>
 <style>
 text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
@@ -161,7 +161,7 @@ ${bites}
       lastMonth=col;
     }
     if(col===0 && row%2===0)parts.push(text(52,335+row*17,labelDate.toLocaleString('en-US',{weekday:'short',timeZone:'UTC'}),14,'#9ebbbb','text-anchor="end"'));
-    const place=`x="${edge+step*col}" y="${323+row*17}" width="15" height="14" rx="2.5"`;
+    const place=`x="${edge+step*col}" y="${323+row*17}" width="15" height="14" rx="0"`;
     parts.push(`<rect ${place} fill="${colors[0]}"><title>${date} · ${count}</title></rect>`);
     if(level) parts.push(`<rect ${place} fill="${colors[level]}" style="animation:b${i} ${loop}s linear infinite" pointer-events="none"/>`);
   }
@@ -169,11 +169,11 @@ ${bites}
   parts.push('<g clip-path="url(#field)">');
   for(let k=body-1;k>=0;k--) {
     const cut=k?Math.min(4,k*.6):0, late=`style="animation-delay:${+(k*pace*.8).toFixed(3)}s"`;
-    parts.push(`<g class="snake" ${late}><rect x="${edge-1+cut}" y="${322+cut}" width="${17-2*cut}" height="${16-2*cut}" rx="${k?5:6}" fill="${k?['#b9a3ff','#a58bff','#9176f5'][k%3]:'#efe8ff'}"/>`+
+    parts.push(`<g class="snake" ${late}><rect x="${edge-1+cut}" y="${322+cut}" width="${17-2*cut}" height="${16-2*cut}" rx="0" fill="${k?['#b9a3ff','#a58bff','#9176f5'][k%3]:'#efe8ff'}"/>`+
       (k?'':`<circle cx="${edge+10}" cy="327" r="1.9" fill="#061923"/><circle cx="${edge+10}" cy="333" r="1.9" fill="#061923"/>`)+'</g>');
   }
   parts.push('</g>');
-  parts.push(text(62,471,'The snake eats my contributions. Updated every day.',15));
+  parts.push(text(62,471,'The snake eats the squares. Updated every 2 hours.',15));
   parts.push(text(830,471,'Less',15));
   colors.forEach((color,i)=>parts.push(`<rect x="${880+19*i}" y="458" width="15" height="14" rx="2" fill="${color}"/>`));
   parts.push(text(1002,471,'More',15),'</g></svg>');

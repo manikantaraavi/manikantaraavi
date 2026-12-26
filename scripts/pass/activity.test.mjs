@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {dates,fetchCalendar,fromAPI,fromPublicHTML,login,normalize,render,summarize} from './activity.mjs';
+import {dates,fetchCalendar,fromAPI,fromPublicHTML,crawl,login,normalize,render,summarize} from './activity.mjs';
 
 const keys=dates(Date.parse('2025-02-27T13:35:00Z'));
 const rows=keys.map((date,i)=>({date,contributionCount:i>=6 && i<9?i:0}));
@@ -58,6 +58,14 @@ test('zero, sparse and full years render stable SVGs with all days present',()=>
   }
   assert.equal(summarize(normalized.map(d=>({...d,count:1}))).longest,364);
   assert.match(render(normalized,{demo:true}),/DEMO DATA/);
+});
+test('the snake moves one square at a time and eats every active day once',()=>{
+  for(const sample of [normalized,normalized.map(d=>({...d,count:0})),normalized.map((d,i)=>({...d,count:i%3?0:2})),normalized.map(d=>({...d,count:1}))]){
+    const {path,eaten}=crawl(sample);
+    assert.equal(eaten.size,sample.filter(d=>d.count).length);
+    for(let i=1;i<path.length;i++) assert.equal(Math.abs(path[i][0]-path[i-1][0])+Math.abs(path[i][1]-path[i-1][1]),1);
+    assert.ok(path.every(([,r])=>r>=0&&r<7) && path[0][0]<-7 && path.at(-1)[0]>51+6);
+  }
 });
 test('public profile uses tag-free Markdown with working local files',()=>{
   const md=read('Readme.md');

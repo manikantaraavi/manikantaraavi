@@ -98,6 +98,27 @@ export function summarize(days) {
   return {weeks,total,active,longest,peak:Math.max(...weeks)};
 }
 
+// The snake's way through the calendar, one square per step. It only moves right or up and down,
+// eats every active day on the way, and slithers where there is nothing to eat.
+export function crawl(days,length=7) {
+  const food=Array.from({length:52},(_,c)=>[0,1,2,3,4,5,6].filter(r=>days[c*7+r].count));
+  const path=[], eaten=new Map();
+  let col=-length-1,row=3,turn=1,quiet=0;
+  const stay=()=>{ path.push([col,row]); const i=col*7+row; if(col>=0 && col<52 && days[i].count && !eaten.has(i)) eaten.set(i,path.length-1); };
+  const climb=to=>{ while(row!==to){ row+=Math.sign(to-row); stay(); } };
+  stay();
+  while(col<52+length) {
+    col++; stay();
+    const rows=food[col]||[];
+    if(rows.length) {
+      const top=rows[0],end=rows.at(-1);
+      if(Math.abs(row-top)<=Math.abs(row-end)) { climb(top); climb(end); } else { climb(end); climb(top); }
+      quiet=0;
+    } else if(col>=0 && col<51 && ++quiet%3===0) { climb(Math.max(0,Math.min(6,3+2*turn))); turn=-turn; }
+  }
+  return {path,eaten};
+}
+
 export function render(days,{demo=false}={}) {
   const {weeks,total,active,longest,peak}=summarize(days);
   const highest=Math.max(1,...days.map(d=>d.count));
@@ -110,6 +131,12 @@ export function render(days,{demo=false}={}) {
   const line=weeks.map((n,i)=>`${i?'L':'M'}${x(i)} ${y(n)}`).join(' ');
   const colors=['#17313c','#205457','#2a8378','#54baa1','#a3efcc','#ff8056'];
   const parts=[];
+  const body=7, {path,eaten}=crawl(days,body), last=path.length-1, pace=.11, loop=+(path.length*pace).toFixed(2);
+  const at=i=>+(100*i/last).toFixed(3);
+  const corner=path.filter(([c,r],i)=>!i||i===last||c-path[i-1][0]!==path[i+1][0]-c||r-path[i-1][1]!==path[i+1][1]-r);
+  const steps=new Map(path.map((q,i)=>[q,i]));
+  const moves=corner.map(q=>`${at(steps.get(q))}%{transform:translate(${q[0]*step}px,${q[1]*17}px)}`).join('');
+  const bites=[...eaten].map(([i,n])=>`@keyframes b${i}{0%,${at(n)}%{opacity:1}${+(at(n)+.05).toFixed(3)}%,97%{opacity:0}100%{opacity:1}}`).join('\n');
   const text=(a,b,str,sz=17,fill='#a3bfc1',attrs='')=>`<text x="${a}" y="${b}" font-size="${sz}" fill="${fill}" ${attrs}>${str}</text>`;
   const label=demo?'DEMO DATA  /  52 WEEKS':'52 WEEKS  /  UTC';
   const alt=`${demo?'Demonstration only. ':''}${dateRange}. ${num(total)} contributions on ${active} days. Longest streak ${longest} days. Peak week ${num(peak)} contributions.`;
@@ -128,8 +155,12 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
 @keyframes trail{0%{stroke-dashoffset:42;opacity:0}8%,86%{opacity:1}100%{stroke-dashoffset:-1650;opacity:0}}
 .halo{animation:peak 3s ease-in-out infinite}
 @keyframes peak{0%,100%{opacity:.15}50%{opacity:.48}}
+${bites}
+@keyframes crawl{${moves}}
+.snake{transform:translate(-400px,0);animation:crawl ${loop}s linear infinite}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.pass{opacity:0}}
 </style>
+<clipPath id="field"><rect x="${edge-2}" y="321" width="${52*step}" height="120"/></clipPath>
 <rect x=".75" y=".75" width="1084.5" height="490.5" rx="16" fill="#061923" stroke="#22404a" stroke-width="1.5"/>
 <g transform="translate(35 25)" stroke="#ff8158" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M0 18L8 6l5 7L22 0l13 18H0Z"/><path d="M17 8l5 2 4-3"/></g>`);
   parts.push(text(85,43,'GITHUB ACTIVITY',21,'#ffeacb','font-weight="bold" letter-spacing="1"'));
@@ -164,8 +195,18 @@ text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monosp
       lastMonth=col;
     }
     if(col===0 && row%2===0)parts.push(text(52,335+row*17,labelDate.toLocaleString('en-US',{weekday:'short',timeZone:'UTC'}),14,'#9ebbbb','text-anchor="end"'));
-    parts.push(`<rect x="${edge+step*col}" y="${323+row*17}" width="15" height="14" rx="2.5" fill="${colors[level]}"><title>${date} · ${count}</title></rect>`);
+    const place=`x="${edge+step*col}" y="${323+row*17}" width="15" height="14" rx="2.5"`;
+    parts.push(`<rect ${place} fill="${colors[0]}"><title>${date} · ${count}</title></rect>`);
+    if(level) parts.push(`<rect ${place} fill="${colors[level]}" style="animation:b${i} ${loop}s linear infinite" pointer-events="none"/>`);
   }
+  // Tail first, so the head lies on top. Each part follows the same way a little later.
+  parts.push('<g clip-path="url(#field)">');
+  for(let k=body-1;k>=0;k--) {
+    const cut=k?Math.min(4,k*.6):0, late=`style="animation-delay:${+(k*pace*.8).toFixed(3)}s"`;
+    parts.push(`<g class="snake" ${late}><rect x="${edge-1+cut}" y="${322+cut}" width="${17-2*cut}" height="${16-2*cut}" rx="${k?5:6}" fill="${k?['#ffd58a','#ffb866','#ff9d58'][k%3]:'#fff1cc'}"/>`+
+      (k?'':`<circle cx="${edge+10}" cy="327" r="1.9" fill="#061923"/><circle cx="${edge+10}" cy="333" r="1.9" fill="#061923"/>`)+'</g>');
+  }
+  parts.push('</g>');
   parts.push(text(62,471,'Weekly totals above  /  Daily contributions below',15));
   parts.push(text(830,471,'Less',15));
   colors.forEach((color,i)=>parts.push(`<rect x="${880+19*i}" y="458" width="15" height="14" rx="2" fill="${color}"/>`));

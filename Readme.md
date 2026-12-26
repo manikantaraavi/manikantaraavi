@@ -1,19 +1,31 @@
 [![Manikanta Raavi, AI, Automation and Security Engineer in Hyderabad, India. A side portrait with the Himalayan road fills in dot by dot and turns into ASCII.](art/pass/ride.svg)](https://manikantaraavi.netlify.app/)
 
-**Hi, I’m Mani.** I build AI agents and security tools at Quantium in Hyderabad.
+[Portfolio](https://manikantaraavi.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/manikantaraavi) · [Résumé](https://manikantaraavi.netlify.app/resume.pdf) · [Open my terminal](https://manikantaraavi.netlify.app/terminal/)
 
-[Portfolio](https://manikantaraavi.netlify.app/) · [Open my terminal](https://manikantaraavi.netlify.app/terminal/) · [Lab](https://manikantaraavi.netlify.app/lab/) · [LinkedIn](https://www.linkedin.com/in/manikantaraavi) · [Résumé](https://manikantaraavi.netlify.app/resume.pdf)
+**Hi, I’m Mani.** I started out fixing laptops. Today I build AI agents and security tools at Quantium in Hyderabad. My favourite projects start with a ticket someone has already handled a hundred times.
 
-[![What changed after I automated it: 2,100+ password resets a month without a ticket, 39 of 40 security metrics automated, patch reports in 35 seconds instead of 15 minutes, new app access requests checked every hour](art/pass/wins.svg)](https://manikantaraavi.netlify.app/)
+One of those tickets was a password reset. I built a Slack bot that checks the account in Active Directory, asks the manager for approval and records the reset. It now handles **2,100+ resets a month** without a help desk ticket.
 
-AI explains the risk. A person always makes the decision.
+## What I’m building
 
-![A snake eats the name MANI RAAVI, written in glowing squares](art/pass/snake.svg)
+- **Identity security.** My OAuth reviewer checks Entra permissions and publisher details every hour. Rules score the request, AI explains the risk in Jira, and a person decides whether to approve it.
+- **Incident response.** I’m testing an assistant that turns call transcripts and chat updates into a timeline. Responders get a fresh Jira note every 15 minutes.
+- **Security reporting.** I automated collection for **39 of 40** monthly security metrics and cut patch reporting from **15 minutes to 35 seconds**.
+
+[Explore the demos](https://manikantaraavi.netlify.app/) · [See my experiments](https://manikantaraavi.netlify.app/lab/)
+
+[![A snake crawls through my GitHub contributions of the last 52 weeks and eats them](art/pass/activity.svg)](https://github.com/manikantaraavi?tab=overview#js-contribution-activity)
+
+## Beyond work
 
 [![BandVitals, my offline Android app for the Noise REP fitness band. Open the source on GitHub.](art/pass/band.svg)](https://github.com/manikantaraavi/BandVitals)
 
-My own app for my fitness band. No account, and the data stays on the phone. [Get it for Android](https://github.com/manikantaraavi/BandVitals/releases/latest).
+I wanted to see my sleep, effort and recovery without creating another account. [BandVitals](https://github.com/manikantaraavi/BandVitals) reads my band over Bluetooth and keeps the data on my phone. [Download the Android app](https://github.com/manikantaraavi/BandVitals/releases/latest).
 
-**Certified:** [Claude Architect](https://www.credly.com/badges/66c24ab0-3b40-4bfd-adf4-ba71bd9c94e3) · [Claude Developer](https://www.credly.com/badges/e39915b3-784d-42c3-beef-a3f93711da20) · [AWS Solutions Architect](https://www.credly.com/badges/cdaa46bb-4b85-4de3-8868-cf33e070bec7) · [Microsoft 365 Endpoint Administrator](https://learn.microsoft.com/api/credentials/share/en-us/ManikantaRaavi-2912/239CA6182FE2644B?sharingId=52EC8637199E1660)
+On weekends, I ride my Himalayan and take photos. [That’s the story behind my avatar.](art/pass/portrait.png) [See all my banners and avatars.](design/README.md)
 
-On weekends I ride my Himalayan. [See my banners and avatars.](design/README.md) I’m open to roles in identity, cloud security and automation. [Say hi on LinkedIn.](https://www.linkedin.com/in/manikantaraavi)
+## Certifications
+
+[Claude Certified Architect – Professional](https://www.credly.com/badges/66c24ab0-3b40-4bfd-adf4-ba71bd9c94e3) · [Claude Certified Developer – Professional](https://www.credly.com/badges/e39915b3-784d-42c3-beef-a3f93711da20) · [AWS Solutions Architect – Associate](https://www.credly.com/badges/cdaa46bb-4b85-4de3-8868-cf33e070bec7) · [Microsoft 365 Endpoint Administrator](https://learn.microsoft.com/api/credentials/share/en-us/ManikantaRaavi-2912/239CA6182FE2644B?sharingId=52EC8637199E1660)
+
+I’m open to roles in identity, cloud security and automation. [Get in touch on LinkedIn](https://www.linkedin.com/in/manikantaraavi).

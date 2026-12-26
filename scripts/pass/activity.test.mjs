@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {board,draw} from './snake.mjs';
 import {dates,fetchCalendar,fromAPI,fromPublicHTML,crawl,login,normalize,render,summarize} from './activity.mjs';
 
 const keys=dates(Date.parse('2025-02-27T13:35:00Z'));
@@ -68,15 +67,11 @@ test('the snake moves one square at a time and eats every active day once',()=>{
     assert.ok(path.every(([,r])=>r>=0&&r<7) && path[0][0]<-7 && path.at(-1)[0]>51+6);
   }
 });
-test('the name snake is drawn from the script and eats every square',()=>{
-  assert.equal(read('art/pass/snake.svg').replaceAll('\r\n','\n'),draw());
-  assert.equal(crawl(board(),9).eaten.size,board().filter(c=>c.count).length);
-});
 test('public profile uses tag-free Markdown with working local files',()=>{
   const md=read('Readme.md');
   assert.doesNotMatch(md,/<\/?[a-zA-Z]|<!--|shields\.io|badgen\.net/);
   const assets=Array.from(md.matchAll(/\]\((art\/pass\/[^)]+)\)/g),m=>m[1]);
-  assert.deepEqual(assets,['art/pass/ride.svg','art/pass/wins.svg','art/pass/snake.svg','art/pass/band.svg']);
+  assert.deepEqual(assets,['art/pass/ride.svg','art/pass/activity.svg','art/pass/band.svg','art/pass/portrait.png']);
   for(const file of assets){
     if(file.endsWith('.png')) {
       const bytes=readFileSync(new URL('../../'+file,import.meta.url));

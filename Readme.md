@@ -1,4 +1,4 @@
-[![Manikanta Raavi, AI, Automation and Security Engineer in Hyderabad, India. An ASCII side portrait with the Himalayan road.](art/pass/ride.svg)](https://manikantaraavi.netlify.app/)
+[![Manikanta Raavi, AI, Automation and Security Engineer in Hyderabad, India. A side portrait with the Himalayan road fills in dot by dot and turns into ASCII.](art/pass/ride.svg)](https://manikantaraavi.netlify.app/)
 
 [Portfolio](https://manikantaraavi.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/manikantaraavi) · [Résumé](https://manikantaraavi.netlify.app/resume.pdf) · [Open my terminal](https://manikantaraavi.netlify.app/terminal/)
 
@@ -22,7 +22,7 @@ One of those tickets was a password reset. I built a Slack bot that checks the a
 
 I wanted to see my sleep, effort and recovery without creating another account. [BandVitals](https://github.com/manikantaraavi/BandVitals) reads my band over Bluetooth and keeps the data on my phone. [Download the Android app](https://github.com/manikantaraavi/BandVitals/releases/latest).
 
-On weekends, I ride my Himalayan and take photos. [That’s the story behind my avatar.](art/pass/portrait.png)
+On weekends, I ride my Himalayan and take photos. [That’s the story behind my avatar.](art/pass/portrait.png) [See all my banners and avatars.](design/README.md)
 
 ## Certifications
 

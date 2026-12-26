@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="156" viewBox="0 0 1086 156" role="img" aria-labelledby="t desc">
+<title id="t">BandVitals</title><desc id="desc">An offline Android app for the Noise REP. A signal traces a heart beat.</desc>
+<style>
+@keyframes beat{from{stroke-dashoffset:90}to{stroke-dashoffset:-910}}
+.beat{stroke-dasharray:90 910;animation:beat 5s linear infinite}
+@media(prefers-reduced-motion:reduce){.beat{animation:none}}
+</style>
+<defs>
+<linearGradient id="sea"><stop stop-color="#06212b"/><stop offset="1" stop-color="#0d4246"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#83dfce" opacity=".24"/></pattern>
+<path id="wave" pathLength="900" d="M425 82H488L502 68 515 82H528L540 101 559 30 578 122 591 82H616Q639 45 663 82H738L752 68 765 82H778L790 101 809 30 828 122 841 82H866Q889 45 913 82H980"/>
+</defs>
+<rect width="1086" height="156" rx="16" fill="url(#sea)"/>
+<rect x="400" width="644" height="156" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<text x="40" y="75" fill="#fff1da" font-weight="bold" font-size="52" letter-spacing="-2">Band<tspan fill="#79e3c8">Vitals</tspan></text>
+<text x="43" y="115" fill="#e0eee6" font-size="22">Offline fitness tracking for Android</text>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+<use href="#wave" stroke="#4dbda9" stroke-width="4"/><use class="beat" href="#wave" stroke="#ff885e" stroke-width="6"/>
+<circle cx="1024" cy="79" r="27" stroke="#7acdbb" stroke-width="2"/>
+<path d="M1015 88l18-18m-17 0h17v17" stroke="#fff1da" stroke-width="3"/>
+</g></svg>

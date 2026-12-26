@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1086" height="148" viewBox="0 0 1086 148" role="img" aria-labelledby="t">
+<title id="t">Open Manikanta’s contribution history on GitHub</title>
+<rect width="1086" height="148" rx="16" fill="#061923"/>
+<circle cx="868" cy="80" r="56" fill="#ff693e"/>
+<path d="M440 147 608 86 633 99 719 49 800 104 891 59 933 87 986 48 1086 110V132Q1086 148 1070 148Z" fill="#166068"/>
+<path d="M460 148 648 89 680 98 751 73 819 113 891 81 939 95 1008 56 1086 93V132Q1086 148 1070 148Z" fill="#0e3742"/>
+<path d="M582 147 745 99 806 119 885 96 910 105 1008 56 1086 93" fill="none" stroke="#a5e1c9" stroke-width="2"/>
+<text x="44" y="65" font-family="sans-serif" font-weight="bold" font-size="36" fill="#fff4df">GitHub activity</text>
+<text x="45" y="104" font-family="monospace" font-size="21" fill="#94dbc8">View my contribution history ↗</text>
+</svg>

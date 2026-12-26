@@ -1,9 +1,6 @@
-name: Profile activity
+name: Profile checks
 
 on:
-  schedule:
-    # Daily at 06:17 in Hyderabad, after the UTC day closes.
-    - cron: '47 0 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -36,30 +33,3 @@ jobs:
           persist-credentials: false
       - run: node --test scripts/pass/activity.test.mjs
 
-  publish:
-    needs: verify
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'manikantaraavi/manikantaraavi'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Fetch and render the last 52 weeks
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/pass/activity.mjs
-      - name: Verify generated graphic and publish only a change
-        shell: bash
-        run: |
-          set -euo pipefail
-          node --test scripts/pass/activity.test.mjs
-          if git diff --quiet -- art/pass/activity.svg; then
-            echo "The activity graph is already current."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- art/pass/activity.svg
-          git commit -m "Refresh GitHub contribution chart" -- art/pass/activity.svg
-          git push origin HEAD:refs/heads/main

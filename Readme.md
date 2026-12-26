@@ -32,7 +32,7 @@ One of those tickets was a password reset. I built a Slack bot that checks the a
 
 I wanted to see my sleep, effort and recovery without creating another account. [BandVitals](https://github.com/manikantaraavi/BandVitals) reads my band over Bluetooth and keeps the data on my phone. [Download the Android app](https://github.com/manikantaraavi/BandVitals/releases/latest).
 
-On weekends, I ride my Himalayan and take photos. [See my banners and avatars.](design/README.md)
+On weekends, I ride my Himalayan and take photos. [See my avatars.](design/README.md)
 
 ## ![Certifications](art/pass/h-certs.svg)
 

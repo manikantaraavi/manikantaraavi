@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="560" viewBox="0 0 1088 560" role="img" aria-labelledby="t d"><title id="t">Mani's terminal</title><desc id="d">Terminal: Role: AI, automation and security at Quantium. First job: fixing laptops. Building: OAuth reviewer, incident assistant. Languages: PowerShell, Python, Kotlin. Systems: Entra ID, AD, Exchange, Slack, Jira. Passwords: 2,100+ resets a month, no ticket. Metrics: 39 of 40 collected automatically. Patching: report in 35 seconds, was 15 minutes. App: BandVitals for Android. Ride: Himalayan. Web: manikantaraavi.netlify.app. LinkedIn: in/manikantaraavi</desc>
+<style>text{font-family:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;white-space:pre}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+@keyframes p0{0%,1.15%{opacity:0}1.20%,97%{opacity:1}98.5%,100%{opacity:0}}.p0{animation:p0 26s linear infinite}
+@keyframes k0_0{0%,3.85%{opacity:0}3.90%,97%{opacity:1}98.5%,100%{opacity:0}}.k0_0{animation:k0_0 26s linear infinite}
+@keyframes k0_1{0%,4.27%{opacity:0}4.32%,97%{opacity:1}98.5%,100%{opacity:0}}.k0_1{animation:k0_1 26s linear infinite}
+@keyframes k0_2{0%,4.69%{opacity:0}4.74%,97%{opacity:1}98.5%,100%{opacity:0}}.k0_2{animation:k0_2 26s linear infinite}
+@keyframes k0_3{0%,5.12%{opacity:0}5.17%,97%{opacity:1}98.5%,100%{opacity:0}}.k0_3{animation:k0_3 26s linear infinite}
+@keyframes k0_4{0%,5.54%{opacity:0}5.59%,97%{opacity:1}98.5%,100%{opacity:0}}.k0_4{animation:k0_4 26s linear infinite}
+@keyframes k0_5{0%,5.96%{opacity:0}6.01%,97%{opacity:1}98.5%,100%{opacity:0}}.k0_5{animation:k0_5 26s linear infinite}
+@keyframes who{0%,7.92%{opacity:0}7.97%,97%{opacity:1}98.5%,100%{opacity:0}}.who{animation:who 26s linear infinite}
+@keyframes p1{0%,9.85%{opacity:0}9.90%,97%{opacity:1}98.5%,100%{opacity:0}}.p1{animation:p1 26s linear infinite}
+@keyframes k1_0{0%,12.54%{opacity:0}12.59%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_0{animation:k1_0 26s linear infinite}
+@keyframes k1_1{0%,12.96%{opacity:0}13.01%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_1{animation:k1_1 26s linear infinite}
+@keyframes k1_2{0%,13.38%{opacity:0}13.43%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_2{animation:k1_2 26s linear infinite}
+@keyframes k1_3{0%,13.81%{opacity:0}13.86%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_3{animation:k1_3 26s linear infinite}
+@keyframes k1_4{0%,14.23%{opacity:0}14.28%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_4{animation:k1_4 26s linear infinite}
+@keyframes k1_5{0%,14.65%{opacity:0}14.70%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_5{animation:k1_5 26s linear infinite}
+@keyframes k1_6{0%,15.08%{opacity:0}15.13%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_6{animation:k1_6 26s linear infinite}
+@keyframes k1_7{0%,15.50%{opacity:0}15.55%,97%{opacity:1}98.5%,100%{opacity:0}}.k1_7{animation:k1_7 26s linear infinite}
+@keyframes f0{0%,17.46%{opacity:0}17.51%,97%{opacity:1}98.5%,100%{opacity:0}}.f0{animation:f0 26s linear infinite}
+@keyframes f1{0%,17.64%{opacity:0}17.69%,97%{opacity:1}98.5%,100%{opacity:0}}.f1{animation:f1 26s linear infinite}
+@keyframes f2{0%,17.81%{opacity:0}17.86%,97%{opacity:1}98.5%,100%{opacity:0}}.f2{animation:f2 26s linear infinite}
+@keyframes f3{0%,17.98%{opacity:0}18.03%,97%{opacity:1}98.5%,100%{opacity:0}}.f3{animation:f3 26s linear infinite}
+@keyframes f4{0%,18.16%{opacity:0}18.21%,97%{opacity:1}98.5%,100%{opacity:0}}.f4{animation:f4 26s linear infinite}
+@keyframes f5{0%,18.33%{opacity:0}18.38%,97%{opacity:1}98.5%,100%{opacity:0}}.f5{animation:f5 26s linear infinite}
+@keyframes f6{0%,18.51%{opacity:0}18.56%,97%{opacity:1}98.5%,100%{opacity:0}}.f6{animation:f6 26s linear infinite}
+@keyframes f7{0%,18.68%{opacity:0}18.73%,97%{opacity:1}98.5%,100%{opacity:0}}.f7{animation:f7 26s linear infinite}
+@keyframes f8{0%,18.85%{opacity:0}18.90%,97%{opacity:1}98.5%,100%{opacity:0}}.f8{animation:f8 26s linear infinite}
+@keyframes f9{0%,19.03%{opacity:0}19.08%,97%{opacity:1}98.5%,100%{opacity:0}}.f9{animation:f9 26s linear infinite}
+@keyframes f10{0%,19.20%{opacity:0}19.25%,97%{opacity:1}98.5%,100%{opacity:0}}.f10{animation:f10 26s linear infinite}
+@keyframes f11{0%,19.38%{opacity:0}19.43%,97%{opacity:1}98.5%,100%{opacity:0}}.f11{animation:f11 26s linear infinite}
+@keyframes f12{0%,19.55%{opacity:0}19.60%,97%{opacity:1}98.5%,100%{opacity:0}}.f12{animation:f12 26s linear infinite}
+@keyframes f13{0%,19.73%{opacity:0}19.78%,97%{opacity:1}98.5%,100%{opacity:0}}.f13{animation:f13 26s linear infinite}
+@keyframes f14{0%,19.90%{opacity:0}19.95%,97%{opacity:1}98.5%,100%{opacity:0}}.f14{animation:f14 26s linear infinite}
+@keyframes f15{0%,20.07%{opacity:0}20.12%,97%{opacity:1}98.5%,100%{opacity:0}}.f15{animation:f15 26s linear infinite}
+@keyframes f16{0%,20.25%{opacity:0}20.30%,97%{opacity:1}98.5%,100%{opacity:0}}.f16{animation:f16 26s linear infinite}
+@keyframes f17{0%,20.42%{opacity:0}20.47%,97%{opacity:1}98.5%,100%{opacity:0}}.f17{animation:f17 26s linear infinite}
+@keyframes f18{0%,20.60%{opacity:0}20.65%,97%{opacity:1}98.5%,100%{opacity:0}}.f18{animation:f18 26s linear infinite}
+@keyframes f19{0%,20.77%{opacity:0}20.82%,97%{opacity:1}98.5%,100%{opacity:0}}.f19{animation:f19 26s linear infinite}
+@keyframes f20{0%,20.94%{opacity:0}20.99%,97%{opacity:1}98.5%,100%{opacity:0}}.f20{animation:f20 26s linear infinite}
+@keyframes f21{0%,21.12%{opacity:0}21.17%,97%{opacity:1}98.5%,100%{opacity:0}}.f21{animation:f21 26s linear infinite}
+@keyframes f22{0%,21.29%{opacity:0}21.34%,97%{opacity:1}98.5%,100%{opacity:0}}.f22{animation:f22 26s linear infinite}
+@keyframes f23{0%,21.47%{opacity:0}21.52%,97%{opacity:1}98.5%,100%{opacity:0}}.f23{animation:f23 26s linear infinite}
+@keyframes f24{0%,21.64%{opacity:0}21.69%,97%{opacity:1}98.5%,100%{opacity:0}}.f24{animation:f24 26s linear infinite}
+@keyframes f25{0%,21.82%{opacity:0}21.87%,97%{opacity:1}98.5%,100%{opacity:0}}.f25{animation:f25 26s linear infinite}
+@keyframes f26{0%,21.99%{opacity:0}22.04%,97%{opacity:1}98.5%,100%{opacity:0}}.f26{animation:f26 26s linear infinite}
+@keyframes f27{0%,22.16%{opacity:0}22.21%,97%{opacity:1}98.5%,100%{opacity:0}}.f27{animation:f27 26s linear infinite}
+@keyframes f28{0%,22.34%{opacity:0}22.39%,97%{opacity:1}98.5%,100%{opacity:0}}.f28{animation:f28 26s linear infinite}
+@keyframes f29{0%,22.51%{opacity:0}22.56%,97%{opacity:1}98.5%,100%{opacity:0}}.f29{animation:f29 26s linear infinite}
+@keyframes f30{0%,22.69%{opacity:0}22.74%,97%{opacity:1}98.5%,100%{opacity:0}}.f30{animation:f30 26s linear infinite}
+@keyframes f31{0%,22.86%{opacity:0}22.91%,97%{opacity:1}98.5%,100%{opacity:0}}.f31{animation:f31 26s linear infinite}
+@keyframes f32{0%,23.03%{opacity:0}23.08%,97%{opacity:1}98.5%,100%{opacity:0}}.f32{animation:f32 26s linear infinite}
+@keyframes f33{0%,23.21%{opacity:0}23.26%,97%{opacity:1}98.5%,100%{opacity:0}}.f33{animation:f33 26s linear infinite}
+@keyframes f34{0%,23.38%{opacity:0}23.43%,97%{opacity:1}98.5%,100%{opacity:0}}.f34{animation:f34 26s linear infinite}
+@keyframes f35{0%,23.56%{opacity:0}23.61%,97%{opacity:1}98.5%,100%{opacity:0}}.f35{animation:f35 26s linear infinite}
+@keyframes f36{0%,23.73%{opacity:0}23.78%,97%{opacity:1}98.5%,100%{opacity:0}}.f36{animation:f36 26s linear infinite}
+@keyframes f37{0%,23.91%{opacity:0}23.96%,97%{opacity:1}98.5%,100%{opacity:0}}.f37{animation:f37 26s linear infinite}
+@keyframes f38{0%,24.08%{opacity:0}24.13%,97%{opacity:1}98.5%,100%{opacity:0}}.f38{animation:f38 26s linear infinite}
+@keyframes f39{0%,24.25%{opacity:0}24.30%,97%{opacity:1}98.5%,100%{opacity:0}}.f39{animation:f39 26s linear infinite}
+@keyframes f40{0%,24.43%{opacity:0}24.48%,97%{opacity:1}98.5%,100%{opacity:0}}.f40{animation:f40 26s linear infinite}
+@keyframes f41{0%,24.60%{opacity:0}24.65%,97%{opacity:1}98.5%,100%{opacity:0}}.f41{animation:f41 26s linear infinite}
+@keyframes f42{0%,24.78%{opacity:0}24.83%,97%{opacity:1}98.5%,100%{opacity:0}}.f42{animation:f42 26s linear infinite}
+@keyframes f43{0%,24.95%{opacity:0}25.00%,97%{opacity:1}98.5%,100%{opacity:0}}.f43{animation:f43 26s linear infinite}
+@keyframes f44{0%,25.12%{opacity:0}25.17%,97%{opacity:1}98.5%,100%{opacity:0}}.f44{animation:f44 26s linear infinite}
+@keyframes f45{0%,25.30%{opacity:0}25.35%,97%{opacity:1}98.5%,100%{opacity:0}}.f45{animation:f45 26s linear infinite}
+@keyframes f46{0%,25.47%{opacity:0}25.52%,97%{opacity:1}98.5%,100%{opacity:0}}.f46{animation:f46 26s linear infinite}
+@keyframes f47{0%,25.65%{opacity:0}25.70%,97%{opacity:1}98.5%,100%{opacity:0}}.f47{animation:f47 26s linear infinite}
+@keyframes f48{0%,25.82%{opacity:0}25.87%,97%{opacity:1}98.5%,100%{opacity:0}}.f48{animation:f48 26s linear infinite}
+@keyframes f49{0%,26.00%{opacity:0}26.05%,97%{opacity:1}98.5%,100%{opacity:0}}.f49{animation:f49 26s linear infinite}
+@keyframes f50{0%,26.17%{opacity:0}26.22%,97%{opacity:1}98.5%,100%{opacity:0}}.f50{animation:f50 26s linear infinite}
+@keyframes f51{0%,26.34%{opacity:0}26.39%,97%{opacity:1}98.5%,100%{opacity:0}}.f51{animation:f51 26s linear infinite}
+@keyframes f52{0%,26.52%{opacity:0}26.57%,97%{opacity:1}98.5%,100%{opacity:0}}.f52{animation:f52 26s linear infinite}
+@keyframes i0{0%,19.38%{opacity:0}19.43%,97%{opacity:1}98.5%,100%{opacity:0}}.i0{animation:i0 26s linear infinite}
+@keyframes i1{0%,20.46%{opacity:0}20.51%,97%{opacity:1}98.5%,100%{opacity:0}}.i1{animation:i1 26s linear infinite}
+@keyframes i2{0%,21.54%{opacity:0}21.59%,97%{opacity:1}98.5%,100%{opacity:0}}.i2{animation:i2 26s linear infinite}
+@keyframes i3{0%,22.62%{opacity:0}22.67%,97%{opacity:1}98.5%,100%{opacity:0}}.i3{animation:i3 26s linear infinite}
+@keyframes i4{0%,23.69%{opacity:0}23.74%,97%{opacity:1}98.5%,100%{opacity:0}}.i4{animation:i4 26s linear infinite}
+@keyframes i5{0%,24.77%{opacity:0}24.82%,97%{opacity:1}98.5%,100%{opacity:0}}.i5{animation:i5 26s linear infinite}
+@keyframes i6{0%,25.85%{opacity:0}25.90%,97%{opacity:1}98.5%,100%{opacity:0}}.i6{animation:i6 26s linear infinite}
+@keyframes i7{0%,26.92%{opacity:0}26.97%,97%{opacity:1}98.5%,100%{opacity:0}}.i7{animation:i7 26s linear infinite}
+@keyframes i8{0%,28.00%{opacity:0}28.05%,97%{opacity:1}98.5%,100%{opacity:0}}.i8{animation:i8 26s linear infinite}
+@keyframes i9{0%,29.08%{opacity:0}29.13%,97%{opacity:1}98.5%,100%{opacity:0}}.i9{animation:i9 26s linear infinite}
+@keyframes i10{0%,30.15%{opacity:0}30.20%,97%{opacity:1}98.5%,100%{opacity:0}}.i10{animation:i10 26s linear infinite}
+@keyframes i11{0%,31.23%{opacity:0}31.28%,97%{opacity:1}98.5%,100%{opacity:0}}.i11{animation:i11 26s linear infinite}
+@keyframes i12{0%,32.31%{opacity:0}32.36%,97%{opacity:1}98.5%,100%{opacity:0}}.i12{animation:i12 26s linear infinite}
+@keyframes i13{0%,33.38%{opacity:0}33.43%,97%{opacity:1}98.5%,100%{opacity:0}}.i13{animation:i13 26s linear infinite}
+@keyframes i14{0%,34.46%{opacity:0}34.51%,97%{opacity:1}98.5%,100%{opacity:0}}.i14{animation:i14 26s linear infinite}
+@keyframes i15{0%,35.54%{opacity:0}35.59%,97%{opacity:1}98.5%,100%{opacity:0}}.i15{animation:i15 26s linear infinite}
+@keyframes sw{0%,37.46%{opacity:0}37.51%,97%{opacity:1}98.5%,100%{opacity:0}}.sw{animation:sw 26s linear infinite}
+@keyframes p9{0%,39.00%{opacity:0}39.05%,97%{opacity:1}98.5%,100%{opacity:0}}.p9{animation:p9 26s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1086" height="558" fill="#0a1424" stroke="#2b3b57" stroke-width="2"/><rect x="2" y="2" width="1084" height="34" fill="#13223a"/>
+<g shape-rendering="crispEdges"><rect x="18" y="13" width="12" height="12" fill="#ff5d6c"/><rect x="38" y="13" width="12" height="12" fill="#ffd27a"/><rect x="58" y="13" width="12" height="12" fill="#35e39a"/></g><text x="544.0" y="25" font-size="15" fill="#8fa3b8" text-anchor="middle">mani@hyderabad: ~</text>
+<text x="30" y="74" font-size="16" fill="#7fe8bf" class="p0" xml:space="preserve" textLength="172.8"><tspan fill="#7fe8bf">mani@hyderabad</tspan><tspan fill="#8fa3b8"> ~ $</tspan></text>
+<text x="212.4" y="74" font-size="16" fill="#fff1cc" class="k0_0" xml:space="preserve">w</text>
+<text x="222.0" y="74" font-size="16" fill="#fff1cc" class="k0_1" xml:space="preserve">h</text>
+<text x="231.6" y="74" font-size="16" fill="#fff1cc" class="k0_2" xml:space="preserve">o</text>
+<text x="241.2" y="74" font-size="16" fill="#fff1cc" class="k0_3" xml:space="preserve">a</text>
+<text x="250.8" y="74" font-size="16" fill="#fff1cc" class="k0_4" xml:space="preserve">m</text>
+<text x="260.4" y="74" font-size="16" fill="#fff1cc" class="k0_5" xml:space="preserve">i</text>
+<text x="30" y="98" font-size="16" fill="#c8d6e5" class="who" xml:space="preserve">Manikanta Raavi. AI, automation and security.</text>
+<text x="30" y="130" font-size="16" fill="#7fe8bf" class="p1" xml:space="preserve" textLength="172.8"><tspan fill="#7fe8bf">mani@hyderabad</tspan><tspan fill="#8fa3b8"> ~ $</tspan></text>
+<text x="212.4" y="130" font-size="16" fill="#fff1cc" class="k1_0" xml:space="preserve">n</text>
+<text x="222.0" y="130" font-size="16" fill="#fff1cc" class="k1_1" xml:space="preserve">e</text>
+<text x="231.6" y="130" font-size="16" fill="#fff1cc" class="k1_2" xml:space="preserve">o</text>
+<text x="241.2" y="130" font-size="16" fill="#fff1cc" class="k1_3" xml:space="preserve">f</text>
+<text x="250.8" y="130" font-size="16" fill="#fff1cc" class="k1_4" xml:space="preserve">e</text>
+<text x="260.4" y="130" font-size="16" fill="#fff1cc" class="k1_5" xml:space="preserve">t</text>
+<text x="270.0" y="130" font-size="16" fill="#fff1cc" class="k1_6" xml:space="preserve">c</text>
+<text x="279.6" y="130" font-size="16" fill="#fff1cc" class="k1_7" xml:space="preserve">h</text>
+<text x="104.9" y="160.0" font-size="6.95" fill="#ffd27a" class="f0" xml:space="preserve" textLength="175.2" lengthAdjust="spacingAndGlyphs">A#%%%%V##        #R#     @#x%% ####%V+xx++</text>
+<text x="88.2" y="167.1" font-size="6.95" fill="#ffd27a" class="f1" xml:space="preserve" textLength="221.1" lengthAdjust="spacingAndGlyphs">#I#%#@#%#@#%#@%%#   %%  #V###%-I+---+--+;x#  +;+  %x%</text>
+<text x="79.9" y="174.2" font-size="6.95" fill="#ffd27a" class="f2" xml:space="preserve" textLength="237.8" lengthAdjust="spacingAndGlyphs">Ax#@#%#@#%#@#%#@#%#%##x+R%#-;;::;;::::..:::;;;-+;:+ %+;x#</text>
+<text x="75.7" y="181.3" font-size="6.95" fill="#ffd27a" class="f3" xml:space="preserve" textLength="246.1" lengthAdjust="spacingAndGlyphs">%#%#@#%#@#%#@#%#@#%#--Ax--+-;:::::::.:;::::;:.::.::;-++:;xV</text>
+<text x="67.4" y="188.4" font-size="6.95" fill="#ffd27a" class="f4" xml:space="preserve" textLength="271.1" lengthAdjust="spacingAndGlyphs">##@#%#@#%#@#%#@#%#@%%-;#%x+:;;::::::;;;:-;:::;:::::;;;:::::++#%A#</text>
+<text x="63.2" y="195.5" font-size="6.95" fill="#ffd27a" class="f5" xml:space="preserve" textLength="279.5" lengthAdjust="spacingAndGlyphs">#%#@#%#@#%#@#%#@#%#@#%+;-:::;-::;;::::::::;;::::::::;:..::::-V   +%</text>
+<text x="63.2" y="202.6" font-size="6.95" fill="#ffd27a" class="f6" xml:space="preserve" textLength="279.5" lengthAdjust="spacingAndGlyphs">#%#@#%#@#%#@#%#xV---;-I;:.::;::-;:::::::.:::::::::::::..:.::-%   +%</text>
+<text x="59.0" y="209.7" font-size="6.95" fill="#ffd27a" class="f7" xml:space="preserve" textLength="279.5" lengthAdjust="spacingAndGlyphs">##%#@#%#@#%#@#%#@#%#-;;;;::::.::::.:;-;;:::..:.::::::.::::..::;---%</text>
+<text x="59.0" y="216.8" font-size="6.95" fill="#ffd27a" class="f8" xml:space="preserve" textLength="279.5" lengthAdjust="spacingAndGlyphs">%#%#@#%#@#%#@#%%%Vx-;;--;;;;;;::.:.:;;::..:::;;::.::::::--+::::+xA%</text>
+<text x="59.0" y="223.8" font-size="6.95" fill="#ffd27a" class="f9" xml:space="preserve" textLength="283.7" lengthAdjust="spacingAndGlyphs">%#%#@#%#@#%#@%%#@+%;;-;::..::;;:::.:::.::;---+-;---;::-+A%##+:-;+ %%</text>
+<text x="59.0" y="230.9" font-size="6.95" fill="#ffd27a" class="f10" xml:space="preserve" textLength="279.5" lengthAdjust="spacingAndGlyphs">%#%#@#%#@#%#@#%-::;:-;.::::::::::::::..:;A%x+++V%%x+;I%%%##R#+--;A#</text>
+<text x="63.2" y="238.0" font-size="6.95" fill="#ffd27a" class="f11" xml:space="preserve" textLength="271.1" lengthAdjust="spacingAndGlyphs">#%#@#%#@#%#@#R;::::::..:;;;:.:::::.:.::;+x%R%%xxxA+%##@A#####V;x#</text>
+<text x="63.2" y="245.1" font-size="6.95" fill="#ffd27a" class="f12" xml:space="preserve" textLength="262.8" lengthAdjust="spacingAndGlyphs">#%#@#%#@#%#@#%;;;::::::::.:.:::.:..:.:::-x%%%%V%%xx%I%%%%#R####</text>
+<text x="67.4" y="252.2" font-size="6.95" fill="#ffd27a" class="f13" xml:space="preserve" textLength="262.8" lengthAdjust="spacingAndGlyphs">V#@#%#@#%#@%R#-::;;::.::::::::::::::::-x%%R%%x-;-+-;;;;;--+%V+x</text>
+<text x="71.5" y="259.3" font-size="6.95" fill="#ffd27a" class="f14" xml:space="preserve" textLength="271.1" lengthAdjust="spacingAndGlyphs">#@#%#@#%#x++;::;;::..:..:..::::..:.:-xA%%xx+V+xxx+I-;;;;---;-:A@#</text>
+<text x="75.7" y="266.4" font-size="6.95" fill="#ffd27a" class="f15" xml:space="preserve" textLength="271.1" lengthAdjust="spacingAndGlyphs">#%%#@#%#;-;:.:::::..::::..:..:.::;;-xxxxR++++-A;-+;;:-++x---+% #I</text>
+<text x="84.1" y="273.5" font-size="6.95" fill="#ffb066" class="f16" xml:space="preserve" textLength="262.8" lengthAdjust="spacingAndGlyphs">#%@#%A@#::.:::::..::.:;;;;::.::::;xA%%%%xV+++x+I+--++R%#%--A##%</text>
+<text x="96.6" y="280.6" font-size="6.95" fill="#ffb066" class="f17" xml:space="preserve" textLength="250.3" lengthAdjust="spacingAndGlyphs">##%%x--;.:..::.:.:++x%+V;:.:::+%%%%R#####A%#%%%A%x+%#V#%# #I</text>
+<text x="104.9" y="287.7" font-size="6.95" fill="#ffb066" class="f18" xml:space="preserve" textLength="241.9" lengthAdjust="spacingAndGlyphs">A##%+--::::..:.+xxR#+-#xA::;+%A%%%##V#####I#%%xxR####@A @#</text>
+<text x="104.9" y="294.8" font-size="6.95" fill="#ffb066" class="f19" xml:space="preserve" textLength="237.8" lengthAdjust="spacingAndGlyphs">#%+-;:;::::..:.-%%%++Vx#%+::-xxxxR%%%##A##%x+A+%#%%V%%%%#</text>
+<text x="113.3" y="301.9" font-size="6.95" fill="#ffb066" class="f20" xml:space="preserve" textLength="225.3" lengthAdjust="spacingAndGlyphs">%%+:.:..::::..+%Rx#%+xAx::;+A++xxxVxx%%%I-xx-;;:::--A#</text>
+<text x="113.3" y="309.0" font-size="6.95" fill="#ffb066" class="f21" xml:space="preserve" textLength="229.4" lengthAdjust="spacingAndGlyphs">#R;:;+:.:..:..:+%%%Vxx%%-:;----R++-++Ax;::;:;;::::::;%@</text>
+<text x="117.4" y="316.1" font-size="6.95" fill="#ffb066" class="f22" xml:space="preserve" textLength="221.1" lengthAdjust="spacingAndGlyphs">@x;V+:::..::::.-x%###A%+:;;;;;;--;;-x+.::;-xxR%%%x;:x</text>
+<text x="121.6" y="323.2" font-size="6.95" fill="#ffb066" class="f23" xml:space="preserve" textLength="216.9" lengthAdjust="spacingAndGlyphs">#%x--;:.:::::..:-V+-+%-:;;;;;;;-;;;A+;:-xAx%x%%Vx.:x</text>
+<text x="121.6" y="330.3" font-size="6.95" fill="#ffb066" class="f24" xml:space="preserve" textLength="212.7" lengthAdjust="spacingAndGlyphs">#x--;::.::..:..:-+++Ax-:::::;:;;;:;;-;:-%%%%R%%%%-:</text>
+<text x="125.8" y="337.4" font-size="6.95" fill="#ffb066" class="f25" xml:space="preserve" textLength="208.6" lengthAdjust="spacingAndGlyphs">#+;:.:.::..:..:-V%%%x-::::::::::::::::;-Ax++---+-;</text>
+<text x="129.9" y="344.5" font-size="6.95" fill="#ffb066" class="f26" xml:space="preserve" textLength="204.4" lengthAdjust="spacingAndGlyphs">V#%-:..::.:..:+%%%Ax+:::::::::::::::::;;---;;::;;</text>
+<text x="138.3" y="351.5" font-size="6.95" fill="#ffb066" class="f27" xml:space="preserve" textLength="200.2" lengthAdjust="spacingAndGlyphs">#A::;:..:..;xV%%%%#-:.:::.::::::::::::;;;----;:x</text>
+<text x="142.5" y="358.6" font-size="6.95" fill="#ffb066" class="f28" xml:space="preserve" textLength="196.1" lengthAdjust="spacingAndGlyphs">%--I+:.:..-x%%%A%x+-:.:..:..:.:::.:::::::;;;;:+</text>
+<text x="150.8" y="365.7" font-size="6.95" fill="#ffb066" class="f29" xml:space="preserve" textLength="183.5" lengthAdjust="spacingAndGlyphs">#xx+;-::+#V%%%%%I+-;;:.:..:..:..:.::::::::.:</text>
+<text x="146.6" y="372.8" font-size="6.95" fill="#ff8a4c" class="f30" xml:space="preserve" textLength="183.5" lengthAdjust="spacingAndGlyphs">#+::::::-+#x%%A%%%x+A--;;:::..:..:..:..:..:-</text>
+<text x="142.5" y="379.9" font-size="6.95" fill="#ff8a4c" class="f31" xml:space="preserve" textLength="179.4" lengthAdjust="spacingAndGlyphs">A#:::::::;+#V%%%%%I%xx+-----;;:::::.:;;;-+V</text>
+<text x="134.1" y="387.0" font-size="6.95" fill="#ff8a4c" class="f32" xml:space="preserve" textLength="158.5" lengthAdjust="spacingAndGlyphs">@#%+;::::;;::;-#%AxxxxxAx++++V-----;;x</text>
+<text x="129.9" y="394.1" font-size="6.95" fill="#ff8a4c" class="f33" xml:space="preserve" textLength="162.7" lengthAdjust="spacingAndGlyphs">#+;;---;;::;;;:::-+xxIxxxxx@+++++A++x#@</text>
+<text x="113.3" y="401.2" font-size="6.95" fill="#ff8a4c" class="f34" xml:space="preserve" textLength="183.5" lengthAdjust="spacingAndGlyphs">@@@#V++;::::;;::::;;;::-+x%xA%%%%x#xxxx%I%%@</text>
+<text x="96.6" y="408.3" font-size="6.95" fill="#ff8a4c" class="f35" xml:space="preserve" textLength="208.6" lengthAdjust="spacingAndGlyphs">@#%%xR--;;;;;;::.:;:::::::;::-+x%%%R%xx@xAx##;.-%@</text>
+<text x="84.1" y="415.4" font-size="6.95" fill="#ff8a4c" class="f36" xml:space="preserve" textLength="229.4" lengthAdjust="spacingAndGlyphs">##x+-;:::::;-;:::;;:.:;;::::::::::;Ax%xxxV@#%%#I:..:-R@</text>
+<text x="71.5" y="422.5" font-size="6.95" fill="#ff8a4c" class="f37" xml:space="preserve" textLength="246.1" lengthAdjust="spacingAndGlyphs">#%x-;:::::;;-+#%xA-;:;;:::;;;;;;;;;;;::;+R%%x@#A%%+:.::::+#</text>
+<text x="63.2" y="429.6" font-size="6.95" fill="#ff8a4c" class="f38" xml:space="preserve" textLength="267.0" lengthAdjust="spacingAndGlyphs">#x-:::;::-A+++++V%%xxx-;:;:..:;;;;;;;;;;;;:-x%V++%x%-;:.::::;x#@</text>
+<text x="54.9" y="436.7" font-size="6.95" fill="#ff8a4c" class="f39" xml:space="preserve" textLength="283.7" lengthAdjust="spacingAndGlyphs">#x-;;-+%xI%##%xR---%#A%%%x-;;-::.:;;;;::::::::;-x%%Axx;;+;::::::;+%@</text>
+<text x="46.5" y="443.8" font-size="6.95" fill="#ff8a4c" class="f40" xml:space="preserve" textLength="300.3" lengthAdjust="spacingAndGlyphs">#x;;--+xA##@#%A%x++xV++#@#I%#%xxR+;;:..:..:..:..:.:-x#@#Ix%@;.::::::;+%#</text>
+<text x="38.2" y="450.9" font-size="6.95" fill="#ff8a4c" class="f41" xml:space="preserve" textLength="317.0" lengthAdjust="spacingAndGlyphs">@A+-+---;;;-+-;-+xxRxxx++A+--+xA%xx%xVx;::::::.:..:.:;::-%@@@Ax.:::::;;:;-x#</text>
+<text x="34.0" y="458.0" font-size="6.95" fill="#ff8a4c" class="f42" xml:space="preserve" textLength="321.2" lengthAdjust="spacingAndGlyphs">#%+-;:::-++;:::;;;-++---+-----+---+R---xxA-;;;;:::::.:;;;;:;%@@@-.::::::::.:+</text>
+<text x="34.0" y="465.1" font-size="6.95" fill="#7fe8bf" class="f43" xml:space="preserve" textLength="333.7" lengthAdjust="spacingAndGlyphs">x;:::::::;-++;;::::::;----Axxx-;;;::::::;;------;::::.:::;;::-A@%.::::;::::;+%#@</text>
+<text x="34.0" y="472.2" font-size="6.95" fill="#7fe8bf" class="f44" xml:space="preserve" textLength="346.2" lengthAdjust="spacingAndGlyphs">::::::::::::-;;;;A%%x+----;;;;;;;;;;;;;;;;;;::::::;;:::.:::;;:;%@;:::;::;;;:::-+%#@</text>
+<text x="34.0" y="479.2" font-size="6.95" fill="#7fe8bf" class="f45" xml:space="preserve" textLength="354.6" lengthAdjust="spacingAndGlyphs">:::::::::::::::+-x##Rx+-;;:::.:::;-;;;;;:::::::::;-----;::..::::++::::..:;;;;:::;;+%@</text>
+<text x="34.0" y="486.3" font-size="6.95" fill="#7fe8bf" class="f46" xml:space="preserve" textLength="358.7" lengthAdjust="spacingAndGlyphs">::::::::;-;;::::;.;--+xV%%#%%Ix++-;:;;::::::;:::::;;;;---;:.::.::;:.::::::;:;;:::::;x#</text>
+<text x="34.0" y="493.4" font-size="6.95" fill="#7fe8bf" class="f47" xml:space="preserve" textLength="367.1" lengthAdjust="spacingAndGlyphs">::::::::;-xxx-;::::::::::;;-x%#@Ax;-;+-;:::::::::::;;;;:;;-;::::..:.:::::::;;;::::;::+A#</text>
+<text x="34.0" y="500.5" font-size="6.95" fill="#7fe8bf" class="f48" xml:space="preserve" textLength="371.3" lengthAdjust="spacingAndGlyphs">:::;;:;;::-A%%%x----::::::::.:;+@%;-;@@#%A;;;:;;;:::::;;;:;;;;:::::.:::;:::::::::::;::;;%</text>
+<text x="34.0" y="507.6" font-size="6.95" fill="#7fe8bf" class="f49" xml:space="preserve" textLength="375.4" lengthAdjust="spacingAndGlyphs">::::::;;:::;-xI%x++xR;:::;;++x%#A#;:%@V@@%;;::;+xxR:;;:.:::::::::::.:;:::;:::::;;;:::::;:x</text>
+<text x="34.0" y="514.7" font-size="6.95" fill="#7fe8bf" class="f50" xml:space="preserve" textLength="375.4" lengthAdjust="spacingAndGlyphs">::::::::::-A+---+-:;--xV##@@@I@###%R#x+-;::;;:::;-+-;V+;::::::::::::.:::::;::::;::;:::::::</text>
+<text x="34.0" y="521.8" font-size="6.95" fill="#7fe8bf" class="f51" xml:space="preserve" textLength="379.6" lengthAdjust="spacingAndGlyphs">::::::::::;;---;::-;R@@@@@A@@#@@A@@#+-;;::::;::::::;;:-+-;;;::::::::.:;:::;:::::;::;::::::;</text>
+<text x="34.0" y="528.9" font-size="6.95" fill="#7fe8bf" class="f52" xml:space="preserve" textLength="383.8" lengthAdjust="spacingAndGlyphs">:::::::::::::::;;;;:-#@V##@@@I###@@R@@@##A%x+++---;;--;;;;-;;;:::::::::;:::;:::::::;;::::::+</text>
+<text x="506" y="162" font-size="16" fill="#fff" class="i0" xml:space="preserve" textLength="556.0"><tspan fill="#ff8a4c" font-weight="bold">mani@hyderabad</tspan><tspan fill="#33485f"> ──────────────────────────────────────────</tspan></text>
+<text x="506" y="185.4" font-size="16" fill="#fff" class="i1" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Role:</tspan><tspan fill="#33485f"> ........... </tspan><tspan fill="#e6eef7">AI, automation and security at Quantium</tspan></text>
+<text x="506" y="208.8" font-size="16" fill="#fff" class="i2" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">First job:</tspan><tspan fill="#33485f"> ............................... </tspan><tspan fill="#e6eef7">fixing laptops</tspan></text>
+<text x="506" y="232.20000000000002" font-size="16" fill="#fff" class="i3" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Building:</tspan><tspan fill="#33485f"> ............ </tspan><tspan fill="#e6eef7">OAuth reviewer, incident assistant</tspan></text>
+<text x="506" y="255.60000000000002" font-size="16" fill="#fff" class="i4" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Languages:</tspan><tspan fill="#33485f"> ................... </tspan><tspan fill="#e6eef7">PowerShell, Python, Kotlin</tspan></text>
+<text x="506" y="279.0" font-size="16" fill="#fff" class="i5" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Systems:</tspan><tspan fill="#33485f"> ............ </tspan><tspan fill="#e6eef7">Entra ID, AD, Exchange, Slack, Jira</tspan></text>
+<text x="506" y="306.4" font-size="16" fill="#fff" class="i6" xml:space="preserve" textLength="556.0"><tspan fill="#ff8a4c" font-weight="bold">automated</tspan><tspan fill="#33485f"> ───────────────────────────────────────────────</tspan></text>
+<text x="506" y="329.79999999999995" font-size="16" fill="#fff" class="i7" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Passwords:</tspan><tspan fill="#33485f"> ............. </tspan><tspan fill="#e6eef7">2,100+ resets a month, no ticket</tspan></text>
+<text x="506" y="353.19999999999993" font-size="16" fill="#fff" class="i8" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Metrics:</tspan><tspan fill="#33485f"> ............... </tspan><tspan fill="#e6eef7">39 of 40 collected automatically</tspan></text>
+<text x="506" y="376.5999999999999" font-size="16" fill="#fff" class="i9" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Patching:</tspan><tspan fill="#33485f"> .......... </tspan><tspan fill="#e6eef7">report in 35 seconds, was 15 minutes</tspan></text>
+<text x="506" y="403.9999999999999" font-size="16" fill="#fff" class="i10" xml:space="preserve" textLength="556.0"><tspan fill="#ff8a4c" font-weight="bold">off the clock</tspan><tspan fill="#33485f"> ───────────────────────────────────────────</tspan></text>
+<text x="506" y="427.39999999999986" font-size="16" fill="#fff" class="i11" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">App:</tspan><tspan fill="#33485f"> ............................. </tspan><tspan fill="#e6eef7">BandVitals for Android</tspan></text>
+<text x="506" y="450.79999999999984" font-size="16" fill="#fff" class="i12" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Ride:</tspan><tspan fill="#33485f"> ......................................... </tspan><tspan fill="#e6eef7">Himalayan</tspan></text>
+<text x="506" y="478.1999999999998" font-size="16" fill="#fff" class="i13" xml:space="preserve" textLength="556.0"><tspan fill="#ff8a4c" font-weight="bold">contact</tspan><tspan fill="#33485f"> ─────────────────────────────────────────────────</tspan></text>
+<text x="506" y="501.5999999999998" font-size="16" fill="#fff" class="i14" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">Web:</tspan><tspan fill="#33485f"> ......................... </tspan><tspan fill="#e6eef7">manikantaraavi.netlify.app</tspan></text>
+<text x="506" y="524.9999999999998" font-size="16" fill="#fff" class="i15" xml:space="preserve" textLength="556.0"><tspan fill="#7fe8bf">LinkedIn:</tspan><tspan fill="#33485f"> ............................. </tspan><tspan fill="#e6eef7">in/manikantaraavi</tspan></text>
+<g class="sw"><rect x="506" y="540" width="30" height="13" fill="#0f1b2c"/><rect x="536" y="540" width="30" height="13" fill="#c9491d"/><rect x="566" y="540" width="30" height="13" fill="#ff7a3d"/><rect x="596" y="540" width="30" height="13" fill="#ffb35c"/><rect x="626" y="540" width="30" height="13" fill="#ffd27a"/><rect x="656" y="540" width="30" height="13" fill="#7fe8bf"/><rect x="686" y="540" width="30" height="13" fill="#a58bff"/><rect x="716" y="540" width="30" height="13" fill="#fff1cc"/></g>
+<text x="30" y="544" font-size="16" fill="#fff" class="p9" xml:space="preserve" textLength="172.8"><tspan fill="#7fe8bf">mani@hyderabad</tspan><tspan fill="#8fa3b8"> ~ $</tspan></text>
+<g class="p9"><rect class="cur" x="212.4" y="530" width="10" height="18" fill="#ff8a4c"/></g>
+</svg>

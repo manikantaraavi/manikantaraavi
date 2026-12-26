@@ -40,4 +40,6 @@ On weekends, I ride my Himalayan and take photos. [See my banners and avatars.](
 
 [Claude Certified Architect – Professional](https://www.credly.com/badges/66c24ab0-3b40-4bfd-adf4-ba71bd9c94e3) · [Claude Certified Developer – Professional](https://www.credly.com/badges/e39915b3-784d-42c3-beef-a3f93711da20) · [AWS Solutions Architect – Associate](https://www.credly.com/badges/cdaa46bb-4b85-4de3-8868-cf33e070bec7) · [Microsoft 365 Endpoint Administrator](https://learn.microsoft.com/api/credentials/share/en-us/ManikantaRaavi-2912/239CA6182FE2644B?sharingId=52EC8637199E1660)
 
+![My terminal types itself: whoami, then neofetch with my portrait in ASCII. Role: AI, automation and security at Quantium. Languages: PowerShell, Python, Kotlin. Systems: Entra ID, AD, Exchange, Slack, Jira](art/pass/terminal.svg)
+
 I’m open to roles in identity, cloud security and automation. [Get in touch on LinkedIn](https://www.linkedin.com/in/manikantaraavi).

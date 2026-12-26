@@ -71,13 +71,13 @@ test('public profile uses tag-free Markdown with working local files',()=>{
   const md=read('Readme.md');
   assert.doesNotMatch(md,/<\/?[a-zA-Z]|<!--|shields\.io|badgen\.net/);
   const assets=Array.from(md.matchAll(/\]\((art\/pass\/[^)]+)\)/g),m=>m[1]);
-  assert.deepEqual(assets,['art/pass/ride.svg','art/pass/activity.svg','art/pass/band.svg','art/pass/portrait.png']);
+  assert.deepEqual(assets,['art/pass/ride.svg','art/pass/activity.svg','art/pass/band.svg','art/pass/app.png']);
   for(const file of assets){
     if(file.endsWith('.png')) {
       const bytes=readFileSync(new URL('../../'+file,import.meta.url));
       assert.ok(bytes.length<1000000);
-      assert.equal(bytes.readUInt32BE(16),500);
-      assert.equal(bytes.readUInt32BE(20),500);
+      assert.equal(bytes.readUInt32BE(16),1660);
+      assert.equal(bytes.readUInt32BE(20),880);
     } else {
       const svg=read(file);
       assert.match(svg,/^<svg\b[\s\S]*<\/svg>\s*$/);

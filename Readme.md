@@ -1,6 +1,6 @@
 [![Manikanta Raavi, AI, Automation and Security Engineer in Hyderabad, India. A side portrait with the Himalayan road fills in dot by dot and turns into ASCII.](art/pass/ride.svg)](https://manikantaraavi.netlify.app/)
 
-[Portfolio](https://manikantaraavi.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/manikantaraavi) · [Résumé](https://manikantaraavi.netlify.app/resume.pdf) · [Open my terminal](https://manikantaraavi.netlify.app/terminal/)
+[Portfolio](https://manikantaraavi.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/manikantaraavi) · [Résumé](https://manikantaraavi.netlify.app/resume.pdf) · [Open my terminal](https://manikantaraavi.netlify.app/terminal/) · [Lab](https://manikantaraavi.netlify.app/lab/)
 
 **Hi, I’m Mani.** I started out fixing laptops. Today I build AI agents and security tools at Quantium in Hyderabad. My favourite projects start with a ticket someone has already handled a hundred times.
 
@@ -12,17 +12,23 @@ One of those tickets was a password reset. I built a Slack bot that checks the a
 - **Incident response.** I’m testing an assistant that turns call transcripts and chat updates into a timeline. Responders get a fresh Jira note every 15 minutes.
 - **Security reporting.** I automated collection for **39 of 40** monthly security metrics and cut patch reporting from **15 minutes to 35 seconds**.
 
-[Explore the demos](https://manikantaraavi.netlify.app/) · [See my experiments](https://manikantaraavi.netlify.app/lab/)
-
 [![A snake crawls through my GitHub contributions of the last 52 weeks and eats them](art/pass/activity.svg)](https://github.com/manikantaraavi?tab=overview#js-contribution-activity)
+
+## Tools you can use
+
+- [Find distribution list owners](https://github.com/manikantaraavi/Find-DL-Owners-Exchange-Online) in Exchange Online, saved as a CSV.
+- [Clean up an owner field](https://github.com/manikantaraavi/ADGroup-Attribute-Manager) across many Active Directory groups, with a preview before anything changes.
+- [Add people to Slack channels](https://github.com/manikantaraavi/slack-invite-bot) straight from an Excel file.
 
 ## Beyond work
 
 [![BandVitals, my offline Android app for the Noise REP fitness band. Open the source on GitHub.](art/pass/band.svg)](https://github.com/manikantaraavi/BandVitals)
 
+![Three BandVitals screens with sample data: today's recovery, effort with gym mode, and 30 days of recovery](art/pass/app.png)
+
 I wanted to see my sleep, effort and recovery without creating another account. [BandVitals](https://github.com/manikantaraavi/BandVitals) reads my band over Bluetooth and keeps the data on my phone. [Download the Android app](https://github.com/manikantaraavi/BandVitals/releases/latest).
 
-On weekends, I ride my Himalayan and take photos. [That’s the story behind my avatar.](art/pass/portrait.png) [See all my banners and avatars.](design/README.md)
+On weekends, I ride my Himalayan and take photos. [See my banners and avatars.](design/README.md)
 
 ## Certifications
 

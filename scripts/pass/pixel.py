@@ -33,21 +33,6 @@ for name, s, icon in (('building', "WHAT I'M BUILDING", ['.....oo', '....ooo', '
     o, end = word(s, 10, 1, 1, ['#e8642c']*5 + ['#d4521d']*2)
     svg(f'h-{name}.svg', end + 1, 9, 3, s.capitalize().replace("i'm", "I'm"), rows(icon, 0, 1) + o)
 
-# BandVitals: a sunset theme
-o = [R(0, 0, 272, 52, '#2a1033')]
-for y, f in ((0, '#2a1033'), (14, '#3d1540'), (26, '#5c1f47'), (36, '#85304a'), (43, '#b0484a')): o.append(R(0, y, 272, 52-y, f))
-o += [R(0, 50, 272, 2, '#ffb35c')]
-for x, y in ((150, 5), (171, 9), (196, 4), (214, 11), (141, 12), (262, 6), (183, 13), (240, 4)): o.append(R(x, y, 1, 1, 'c', f' class="tw" style="animation-delay:-{x % 5}s"'))
-o.append(word('BANDVITALS', 13, 12, 2, ['#8f2f3f']*7)[0]); o.append(word('BANDVITALS', 12, 11, 2, ['#fff1cc', '#fff1cc', '#ffe0a0', '#ffd27a', '#ffb35c', '#ff9450', '#ff7a5a'])[0])
-o.append('<text x="12" y="38" font-size="5" fill="#ffe3c4">My fitness band app for Android.</text><text x="12" y="45" font-size="5" fill="#ffe3c4">No account needed.</text>')
-beat = [0]*8 + [-1, -2, -1, 0, 0, 2, -9, -14, -6, 5, 8, 3, 0, 0, -1, -3, -3, -1] + [0]*6; x = 142; last = 0
-for i in range(74):
-    v = beat[i % len(beat)]; a, z = min(v, last), max(v, last); last = v
-    o.append(R(x+i, 28+a, 1, z-a+1.5, '#ffd27a', f' class="line" style="animation-delay:{i*.045-3.4:.2f}s"'))
-o.append(rows(['..tttttttttt..', '.tkkkkkkkkkkt.', 'tkkkkkkkkkkkkt', 'tttttttttttttt', 'bbbssssssssbbb', 'bbbswsssssgbbb', 'bbbssssssssbbb', '.bbssssssssbb.', '..bbbbbbbbbb..'], 224, 16, 3))
-o.append(R(254, 31, 3, 3, 'g', ' class="led"'))
-svg('band.svg', 272, 52, 4, 'BandVitals', ''.join(o), '.tw{animation:tw 5s steps(2) infinite}@keyframes tw{50%{opacity:.1}}.line{animation:line 3.4s linear infinite}@keyframes line{0%{opacity:1;fill:#fff}12%{opacity:1;fill:#ffd27a}100%{opacity:.28;fill:#ffd27a}}.led{animation:led 1s infinite}@keyframes led{0%,100%{opacity:.3}15%{opacity:1}}', 'My fitness band app for Android. No account needed. A pulse runs across a sunset to a fitness band with a green light.')
-
 # Inventory: the tools named on this page
 items = [('PowerShell', ['uuuuuuuuuu', 'uwuuuuuuuu', 'uuwuuuuuuu', 'uuuwuuuuuu', 'uuwuuuuuuu', 'uwuuwwwwuu', 'uuuuuuuuuu']), ('Python', ['..uuuu....', '..ukuu....', '..uuuu....', 'uuuuuuyy..', 'uuuyyyyy..', '...yyky...', '...yyyy...']), ('Kotlin', ['pppppppoo.', 'ppppppoo..', 'pppppoo...', 'ppppoo....', 'pppoooo...', 'ppoooooo..', 'poooooooo.']), ('Entra ID', ['....mm....', '...mmmm...', '..mmggmm..', '.mmggggmm.', 'mmggggggmm', '.mmmmmmmm.', '...mmmm...']), ('AD groups', ['..cc..yy..', '..cc..yy..', '.oooo.ooo.', 'ooooooddoo', 'oooo.ddddd', 'oooo.ddddd', 'oooo.ddddd']), ('Exchange', ['wwwwwwwwww', 'wswwwwwwsw', 'wwswwwwsww', 'wwwswwswww', 'wwwwsswwww', 'wwwwwwwwww', 'ssssssssss']), ('Slack', ['..gg.oo...', '..gg.oo...', 'gggg.oooo.', '..........', 'rrrr.yyyy.', '..rr.yy...', '..rr.yy...']), ('Jira', ['uuuuuuu...', '.....uu...', '..uuuuu...', '...u.uu...', 'uuuu.u....', '.uuu......', '.uu.......'])]
 o = [R(0, 0, 272, 56, '#101d31'), R(1, 1, 270, 54, '#2b3b57'), R(2, 2, 268, 52, '#13223a')]; o.append(word('INVENTORY', 8, 6, 1, ['#fff1cc']*7)[0]); o.append('<text x="264" y="11.5" font-size="5" fill="#7fe8bf" text-anchor="end">8 / 8 equipped</text>')

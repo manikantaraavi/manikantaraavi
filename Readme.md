@@ -26,7 +26,7 @@ One of those tickets was a password reset. I built a Slack bot that checks the a
 
 ## ![Beyond work](art/pass/h-beyond.svg)
 
-[![BandVitals, my offline Android app for the Noise REP fitness band. Open the source on GitHub.](art/pass/band.svg)](https://github.com/manikantaraavi/BandVitals)
+[![BandVitals, my private Android app for the Noise REP fitness band. Open the source on GitHub.](art/pass/band.svg)](https://github.com/manikantaraavi/BandVitals)
 
 ![Three BandVitals screens with sample data: today's recovery, effort with gym mode, and 30 days of recovery](art/pass/app.png)
 
